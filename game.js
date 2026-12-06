@@ -174,7 +174,8 @@ function update(dt) {
     }
     bullets = bullets.filter(b => !b.dead);
   }
-  // formation  const alive = enemies.filter(e => e.alive);
+  // formation
+  const alive = enemies.filter(e => e.alive);
   const inForm = alive.filter(e => !e.dive);
   const speed = (22 + level * 3 + (1 - alive.length / (enemies.length)) * 30);
   if (bannerT <= 0.8) fx += fdir * speed * dt;
@@ -382,4 +383,5 @@ updateHud();
 requestAnimationFrame(loop);
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('service-worker.js').catch(() => {}));
 })();
+
 
