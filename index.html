@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>復古小蜜蜂</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="hud">
+    <div class="row">
+      <div class="stat">分數<b id="score">0</b></div>
+      <div class="stat">最高<b id="hi">0</b></div>
+      <div class="stat">關卡<b id="level">1</b></div>
+    </div>
+    <div class="row">
+      <div id="hearts"></div>
+      <div id="buffs"></div>
+      <div class="btns">
+        <button id="pauseBtn" aria-label="暫停">❚❚</button>
+        <button id="muteBtn" aria-label="靜音">🔊</button>
+      </div>
+    </div>
+  </div>
+  <div id="stage"><canvas id="game" width="360" height="520"></canvas></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
